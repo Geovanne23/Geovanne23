@@ -1,70 +1,43 @@
-<div align="center">
-  <h1>Olá, eu sou o Geovanne! 👋</h1>
-  
-  <a href="https://github.com/Geovanne23">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=61DAFB&center=true&vCenter=true&width=436&lines=Desenvolvedor+Front-end;Apaixonado+por+JavaScript;Construindo+interfaces+web" alt="Typing SVG" />
-  </a>
-</div>
+# Olá, eu sou o Geovanne Augusto 👋
 
----
+Busco minha **primeira oportunidade como jovem aprendiz** nas áreas de **tecnologia, administrativo ou atendimento**.
 
-## 👨‍💻 Sobre Mim
-Sou apaixonado por resolver problemas através da tecnologia e criar experiências digitais que impactam a vida das pessoas. 
+Concluí o **ensino médio em 2026** e venho estudando tecnologia de forma contínua, com projetos práticos publicados aqui no GitHub.
 
-- 🚀 Focado em aperfeiçoar minhas habilidades em **JavaScript** e no ecossistema **Front-end**.
-- 💡 Buscando sempre aprender novas tecnologias e aplicar boas práticas de desenvolvimento.
-- 🌱 No momento, estou estudando **React** a fundo.
+## Sobre mim
 
----
+- 🎓 Ensino médio completo (2026)
+- 💻 Participante do **Bootcamp Itaú Java + IA**, na DIO
+- 🧠 Estudos em lógica de programação e desenvolvimento web
+- 📊 Conhecimentos em **Pacote Office e Excel**
+- 🌐 **HTML, CSS e JavaScript**
+- 🇬🇧 Inglês básico
+- 🤝 Interesse em aprender, trabalhar em equipe e apoiar a rotina da empresa
 
-## 🛠️ Tecnologias e Ferramentas
+## Tecnologias e ferramentas
 
-<div align="left">
-<img src="https://img.shields.io/badge/JavaScript-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="javascript" />
-  <img src="https://img.shields.io/badge/Reactjs-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="react" />
-  <img src="https://img.shields.io/badge/Html-F05032?style=for-the-badge&logo=git&logoColor=white" alt="html" />
-  <img src="https://img.shields.io/badge/css-F05032?style=for-the-badge&logo=git&logoColor=white" alt="css" />
-</div>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
----
+> Java faz parte dos meus estudos atuais no Bootcamp Itaú Java + IA (DIO).
 
-## 📂 Projetos em Destaque
+## Projetos
 
-> Explore alguns dos meus principais repositórios:
+| Projeto | Descrição | Tecnologias |
+| :--- | :--- | :--- |
+| [Portifolio](https://github.com/Geovanne23/Portifolio) | Site pessoal com projetos, habilidades e contato | HTML, CSS, JavaScript |
+| [GYM](https://github.com/Geovanne23/GYM) | Projeto web voltado ao universo fitness | JavaScript |
+| [E-Commerce](https://github.com/Geovanne23/E-Commerce) | Projeto de estudo de uma loja virtual | HTML, CSS, JavaScript |
+| [Lista-Tarefa](https://github.com/Geovanne23/Lista-Tarefa) | Lista de tarefas para praticar lógica e interatividade | JavaScript |
+| [Filmes-e-Series](https://github.com/Geovanne23/Filmes-e-Series) | Página de filmes e séries feita para aulas e aprendizado | HTML, CSS |
 
-| Projeto | stack | Status | Link |
-| :--- | :--- | :--- | :--- |
-| **🎥 Filmes e Séries** | `HTML` `CSS` | Concluído | [Acessar 🔗](https://github.com/Geovanne23/Filmes-e-Series) |
-| **🛒 E-Commerce** | `React` `JS` | Concluído | [Acessar 🔗](https://github.com/Geovanne23/E-Commerce) |
-| **🔐 Login Screen** | `Node.js` `CSS` | Concluído | [Acessar 🔗](https://github.com/Geovanne23/Login-Screen) |
+## Contato
 
----
+- LinkedIn: [linkedin.com/in/geovanne-augusto](https://www.linkedin.com/in/geovanne-augusto)
+- E-mail: [geovanne.ado@outlook.com](mailto:geovanne.ado@outlook.com)
 
-## 📈 Estatísticas do GitHub
-
-<div align="center">
-  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Geovanne23&theme=github_dark" />
-</div>
-
-
----
-
-## 📫 Vamos nos conectar?
-
-Dê um alô nas minhas redes sociais ou me envie um e-mail!
-
-<div align="left">
-  <a href="[linkedin](https://www.linkedin.com/in/geovanne-augusto?utm_source=share_via&utm_content=profile&utm_medium=member_android)" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:Geovanne.ado@outlook.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</div>
-
----
-
-<p align="center">
-  Obrigado por visitar meu perfil! 🚀<br>
-  <b>Desenvolvido por Geovanne Augusto</b>
-</p>
+Obrigado por visitar meu perfil!
